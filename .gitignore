@@ -1,21 +1,9 @@
-# System
-Thumbs.db
-ehthumbs.db
+dist/
+out/
 
-# Mac
-.AppleDouble
-.LSOverride
+# Node modules
+node_modules/
 
-# Linux
-*~
-
-# Test coverage
-coverage/
-
-# Runtime data
-pids
-*.pid
-*.seed
-
-# TypeScript
-*.tsbuildinfo
+# Electron build artifacts
+*.asar
+*.exe
