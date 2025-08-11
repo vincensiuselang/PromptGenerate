@@ -1,4 +1,16 @@
+# dependencies
 node_modules/
+
+# build output
+dist/
 release/
+out/
+build/
+
+# electron binaries
 *.exe
 *.asar
+
+# OS junk
+.DS_Store
+Thumbs.db
