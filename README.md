@@ -52,6 +52,3 @@ Stay in touch & let's collab! 👇
 - 🐦 [Twitter](https://X.com/swagtutupkup)  
 - 💻 [GitHub](https://github.com/vincensiuselang)  
 - 📸 [Instagram](https://www.instagram.com/vincenelang)
-
-## 📜 Lisensi
-MIT License © 2025 Vincen-spc
