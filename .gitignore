@@ -1,9 +1,4 @@
-dist/
-out/
-
-# Node modules
 node_modules/
-
-# Electron build artifacts
-*.asar
+release/
 *.exe
+*.asar
