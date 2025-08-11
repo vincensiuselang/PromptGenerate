@@ -44,8 +44,14 @@ npm run dev
 2. Hubungkan akun lo ke [Vercel](https://vercel.com).
 3. Build Command: \`npm run build\`
 4. Output Directory: \`dist\`
-
 ---
+
+## 📲 Connect with Me
+
+Stay in touch & let's collab! 👇  
+- 🐦 [Twitter](https://X.com/swagtutupkup)  
+- 💻 [GitHub](https://github.com/vincensiuselang)  
+- 📸 [Instagram](https://www.instagram.com/vincenelang)
 
 ## 📜 Lisensi
 MIT License © 2025 Vincen-spc
